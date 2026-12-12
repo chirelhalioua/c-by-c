@@ -898,3 +898,16 @@
   transition: transform .2s, background .2s, color .2s;
 }
 .option-item[open] summary { padding-bottom: 8px; }
+
+
+/* Lien vers Chirel Dev dans le crédit du pied de page */
+.footer-bottom .footer-credit-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #b89a62;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.footer-bottom .footer-credit-link:hover {
+  color: var(--gold-bright);
+}
